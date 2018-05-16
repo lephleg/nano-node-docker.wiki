@@ -42,4 +42,4 @@
     $nanoNodeAccount = 'xrb_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'; 
     ```
 
-**That's it!** Navigate to port **8080** on your localhost to access the NANO Node Monitor dashboard.
+**That's it!** Navigate to port **80** on your host (or *8080** on your localhost) to access the NANO Node Monitor dashboard.
