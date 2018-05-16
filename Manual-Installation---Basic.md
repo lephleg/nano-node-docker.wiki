@@ -2,6 +2,7 @@
 
 * Depending on your OS, the appropriate version of Docker Community Edition has to be installed on your machine.  ([Download Docker Community Edition](https://www.docker.com/community-edition#/download))
 * Latest version of Docker-compose should be installed as well. ([Install Docker Compose](https://docs.docker.com/compose/install/))
+* You'll need [cUrl](https://curl.haxx.se/) or a http client that can send POST requests to your node
 * Of course [Git](https://git-scm.com/) and a text editor.
 
 #### Basic Installation steps for IP-served hosts:
