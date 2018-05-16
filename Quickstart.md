@@ -15,6 +15,8 @@ $ ./setup.sh -s
 ```
 -s : Prints the unecrypted seed of the node wallet during the setup (in some cases you may want to avoid this for security purposes)
 
+-f : Enables fast-syncing by fetching the latest ledger and placing it into /root/Raiblocks/.
+
 -d <mydomain.com> : Sets the domain name to be used. Required for SSL-enabled setups.
 
 -e <email@email.com> : Sets your email for Let's Encrypt certificate notifications. Optional for SSL-enabled setups.
