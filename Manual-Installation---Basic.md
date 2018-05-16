@@ -7,26 +7,32 @@
 
 #### Basic Installation steps for IP-served hosts:
 
-1. Download or Clone this repository inside an empty directory in which your OS user has full write access:
+1. Create an external Docker network for your node:
+
+    ```
+    $ docker network create nano-node-network
+    ```
+
+2. Download or Clone this repository inside an empty directory in which your OS user has full write access:
 
     ```
     $ git clone https://github.com/lephleg/nano-node-monitor-docker-stack.git .
     ```
 
-2. Pull the Docker images and run the containers:
+3. Pull the Docker images and run the containers:
 
     ```
     $ docker-compose up -d
     ```
 
-3. If all went well, you should now have the directory structure described in the section above and your containers runnning. You should now create the node wallet using the following commands (where `XXXXXX` you should paste the output of the `wallet_create` command):
+4. If all went well, you should now have the directory structure described in the section above and your containers runnning. You should now create the node wallet using the following commands (where `XXXXXX` you should paste the output of the `wallet_create` command):
 
     ```
     $ curl -d '{ "action" : "wallet_create" }' 127.0.0.1:7076
     $ curl -d '{ "action": "account_create", "wallet": "XXXXXX" }' 127.0.0.1:7076
     ```
 
-4. Open the the NANO Node Monitor config file found in `nano-node-monitor/config.php`. Minimum configuration setup requires the following options set:
+5. Open the the NANO Node Monitor config file found in `nano-node-monitor/config.php`. Minimum configuration setup requires the following options set:
 
     ```
     // the NANO node Docker container hostname
