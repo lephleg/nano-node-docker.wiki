@@ -8,7 +8,7 @@
     $ docker exec nginx-proxy-letsencrypt /app/cert_status
     ```
 
-* To force the lnginx-proxy-letsencrypt container to renew all certificates that are currently in use use the following command:
+* To force the nginx-proxy-letsencrypt container to renew all certificates that are currently in use use the following command:
 
     ```
     $ docker exec nginx-proxy-letsencrypt /app/force_renew
