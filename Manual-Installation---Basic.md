@@ -16,7 +16,7 @@
 2. Download or Clone this repository inside an empty directory in which your OS user has full write access:
 
     ```
-    $ git clone https://github.com/lephleg/nano-node-monitor-docker-stack.git .
+    $ git clone https://github.com/lephleg/nano-node-docker.git .
     ```
 
 3. Pull the Docker images and run the containers:
