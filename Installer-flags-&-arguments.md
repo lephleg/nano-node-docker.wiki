@@ -2,8 +2,6 @@
 
 The following flags are available when running the stack installer:
 
-The following flags are available when running the stack installer:
-
 <table>
     <tr>
         <th width="20px">Flag</th>
@@ -39,7 +37,7 @@ The following flags are available when running the stack installer:
     </tr>
     <tr>
         <td><b>-t</b></td>
-        <td>Docker image tag</td>
+        <td>node image tag</td>
         <td>Indicates the preferred tag for the nanocurrency Docker image. Defaults to "latest". Optional.</td>
     </tr>
 </table>
