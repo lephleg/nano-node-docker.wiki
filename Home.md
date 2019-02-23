@@ -1,4 +1,4 @@
-Welcome to the nano-node-monitor-docker-stack wiki!
+Welcome to the Nano Node Docker wiki!
 
 ### **Description**
 
